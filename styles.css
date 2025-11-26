@@ -1,0 +1,438 @@
+/* Paleta Izakaya
+ Rojo Farol: #CC2E2E
+ Azul Marino Japón: #1F2E45
+ Amarillo Farol: #F0C05A
+ Beige Papel Arroz: #EFE6D9
+ Marrón Madera: #7B4E2E
+*/
+
+body {
+    background-color: #EFE6D9;
+    font-family: "Noto Sans JP", sans-serif;
+    color: #1F2E45;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #CC2E2E;
+    color: #EFE6D9;
+    font-size: 24px;
+    font-weight: 500;;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 40px; 
+}
+
+header .logo img {
+    height: 110px;
+    width: 315px; 
+}
+
+header .vinculos {
+    display: flex;
+    gap: 20px;  /* Espaciado entre enlaces */
+    margin: 0; /* Asegura que no haya márgenes no deseados */
+    padding-bottom: 0; /* Eliminado el padding-bottom que causaba desplazamiento vertical */
+}
+
+header .vinculos a {
+    color: #EFE6D9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header .vinculos a:hover {
+    color: #F0C05A;
+}
+
+section {
+    padding: 20px 40px;
+}
+
+h2 {
+    color: #1F2E45;
+    border-left: 6px solid #F0C05A;
+    padding-left: 12px;
+    font-size: 24px;
+}
+
+.menu-item {
+    background-color: #FFFFFF;
+    border-left: 5px solid #7B4E2E;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+footer {
+    background-color:#CC2E2E;
+    color: #EFE6D9;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+/* --- Estilos para el Footer (añadir al final de styles.css) --- */
+
+footer {
+    background-color:#CC2E2E;
+    color: #EFE6D9;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;    
+    display: flex; 
+    justify-content:space-around;/* Distribuye las columnas */
+    align-items: flex-start; /* Alinea los elementos en la parte superior */
+}
+
+footer h3 {
+    flex-basis: 100%; /* Permite que el título ocupe todo el ancho */
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+footer .primeraColumna,
+footer .segundaColumna {
+    
+    width: 45%; 
+    text-align: left;
+}
+
+footer ul {
+    list-style: none; /* Quita los puntos de la lista */
+    padding: 0;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap; 
+    margin: 0 -20px; 
+}
+
+/* Nuevo estilo para simular una Columna que ocupa la mitad (6/12) */
+.col-6{
+    width: 50%; /* Ocupa la mitad del ancho */
+    padding: 0 20px 20px; /* Añade relleno horizontal y en la parte inferior para espaciado */
+    box-sizing: border-box; /* Asegura que el padding no añada ancho extra al 50% */
+}
+div h2{
+    font-size: 32px; 
+}
+ div h6{
+    font-size: 28px;
+    padding: 0;
+ }
+ /* 1. Define el tamaño de la imagen */
+.aboutUs img {
+    width: 300px; /* Ancho fijo */
+    height: 200px; /* Alto fijo */
+    display: block; /* Necesario para que el margin auto funcione */
+}
+
+/* 2. Centra el contenedor de la imagen */
+.aboutUs {
+    margin-right: 40px; /* Añade espacio a la derecha para separarlo del texto */
+    margin-left: 0; /* Asegura que no haya márgenes no deseados */
+}
+/* Alinea la imagen y los párrafos uno al lado del otro */
+.content-wrapper {
+    display: flex;
+    align-items: flex-start; /* Alinea los elementos en la parte superior */
+    padding: 20px 40px; /* Añade relleno similar a las secciones */
+}
+
+.content-wrapper {
+    display: flex;
+    align-items: flex-start;
+    padding: 30px 60px; /* ⬅️ ¡Aumentado el padding horizontal y vertical! */
+}
+/* Estilos para los párrafos dentro del about us */
+.content-wrapper {
+    display: flex;
+    align-items: flex-start;
+    padding: 30px 80px; /* ⬅️ Distancia aumentada a 80px en los bordes izquierdo/derecho */
+}
+
+.aboutUs {
+    float: left;
+    margin-right: 25px;
+    margin-bottom: 15px; 
+
+}
+
+.aboutUs img {
+    width: 500px; 
+    height: 400px; 
+}
+
+/* Ajusta el texto */
+main p {
+    text-align: justify; 
+    font-size: 24px;
+    margin-left: 30px;
+    /* Asegúrate de limpiar el float después del texto si es necesario */
+}
+/* Estilo para el título principal de la sección "About Us" */
+/* Estilo para el título principal (h2) */
+main h2 {
+    font-size: 52px; /* ⬅️ Ligeramente más grande para más impacto */
+    color: #CC2E2E; 
+    text-align: center; /* Centrado horizontalmente */
+    margin-top: 40px; 
+    margin-bottom: 5px; /* Pequeño espacio para separarlo del h3 */
+    padding: 0 80px; /* Asegura que no se pegue a los bordes si el texto es muy largo */
+}
+
+/* Estilo para el subtítulo (h3) */
+main h3 {
+    font-size: 26px; /* ⬅️ Ajuste de tamaño para subtítulo */
+    color: #1F2E45; 
+    text-align: center; /* Centrado horizontalmente */
+    margin-top: 0; /* Pega el h3 al h2 */
+    margin-bottom: 40px; /* ⬅️ Mayor espacio para separarlo del contenido (imagen/párrafos) */
+    font-style: italic; 
+    font-weight: normal;
+    padding: 0 80px; /* Asegura que no se pegue a los bordes */
+}
+
+/* 1. Contenedor de la Sección */
+.carrusel {
+    padding: 20px 0 40px; 
+    text-align: center;
+    background-color: #EFE6D9; 
+    /* La fuente se hereda de body: "Noto Sans JP" */
+}
+
+/* 2. Título de la Sección */
+.carrusel h2 {
+    color: #1F2E45; /* Color de texto principal */
+    border-left: 6px solid #F0C05A; /* Color de acento */
+    padding-left: 12px;
+    font-size: 24px;
+    font-weight: 700; /* Aseguramos que sea negrita */
+    text-align: left;
+    margin-left: 40px; 
+    display: inline-block;
+}
+
+/* 3. Contenedor de las Tarjetas */
+.carrusel-track {
+    display: flex;
+    overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding: 0 40px;
+    /* La fuente se hereda de body */
+}
+
+/* 4. Estilo de cada Tarjeta de Promoción */
+.carrusel-track article {
+    flex: 0 0 300px;
+    margin-right: 25px;
+    scroll-snap-align: start;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding-bottom: 15px;
+    text-align: center;
+    /* La fuente se hereda de body */
+}
+
+/* 5. Título de la Promoción (h3) */
+.carrusel-track article h3 {
+    color: #CC2E2E; /* Color del header para destacar la promo */
+    font-size: 18px;
+    font-weight: 700; /* Negrita para el título de la promo */
+    margin: 15px 0 10px;
+    padding: 0 10px;
+}
+
+/* 6. Descripción de la Promoción (p) */
+.carrusel-track article p {
+    color: #1F2E45; /* Color del texto principal para la descripción */
+    font-size: 14px;
+    font-weight: 400; /* Normal para la descripción */
+    padding: 0 15px;
+    margin-bottom: 0;
+}
+/* Estilos para el contenedor de la cuadrícula del menú */
+.menu-grid {
+    display: grid;
+    /* Ajusta este valor: 2 columnas de 500px + espaciado requieren 1000px + margen */
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)); 
+    gap: 40px; /* Espacio entre las tarjetas */
+    justify-items: center; /* Centra las tarjetas dentro del grid */
+    padding: 20px 40px;
+}
+
+/* Estilo para cada tarjeta de comida */
+.menu-item-card {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 500px; /* Tamaño máximo para la tarjeta */
+    text-align: center;
+}
+
+/* Estilo para la imagen del alimento */
+.food-img {
+    width: 500px; /* Tamaño solicitado */
+    height: 500px; /* Tamaño solicitado */
+    object-fit: cover; /* Recorta la imagen para que cubra el área */
+    border-radius: 12px 12px 0 0;
+}
+
+/* Detalles de texto debajo de la imagen */
+.item-details {
+    padding: 15px 20px 20px;
+}
+
+/* Estilo del nombre y precio */
+.item-details strong {
+    display: block;
+    font-size: 20px;
+    color: #CC2E2E;
+    margin-bottom: 5px;
+}
+
+/* Estilo de la descripción */
+.item-details p {
+    font-size: 14px;
+    color: #4C5A6D;
+    margin: 0;
+}
+/* ------------------------------------------------ */
+/* ESTILOS DE LOS TÍTULOS H2 DEL MENÚ (ROLLOS, RAMEN, BEBIDAS) */
+/* ------------------------------------------------ */
+
+/* El selector general para los títulos H2 dentro de las secciones de menú */
+.Rollos h2, .Ramen h2, .Bebidas h2 {
+    /* 1. Hacerlos más grandes */
+    font-size: 50px; /* Incrementado de 24px a 32px para mayor impacto */
+    font-weight: 700; 
+    color: #1F2E45; /* Color del texto principal */
+    
+    /* 2. Quitar el borde izquierdo amarillo y su padding */
+    border-left: none; /* Elimina el borde */
+    padding-left: 0;   /* Elimina el padding que el borde requería */
+    
+    /* 3. Centrarlos */
+    text-align: center; 
+    
+    /* Asegurar que el margin-left no interfiera si se había definido */
+    margin-left: 0; 
+    
+    /* 4. Poner una línea abajo (Border Bottom) */
+    border-bottom: 2px solid #CC2E2E; /* Línea de 2px sólida, usando el color rojo principal */
+    width: 200px; /* Definir un ancho para que la línea no ocupe todo el espacio */
+    margin: 0 auto 30px auto; /* Centrar el bloque del H2 y añadir margen inferior */
+    padding-bottom: 5px; /* Pequeño espacio entre el texto y la línea */
+}
+/* ESTILO PARA OCULTAR TEXTO EN LA GALERÍA (SI USA LA MISMA CLASE .carrusel) */
+/* Nota: Si la Galería y Promociones usan la misma clase, se recomienda una clase adicional */
+/* Si usas la misma clase, este CSS es crucial para la GALERÍA: */
+
+/* Puedes usar una clase específica para la Galería si quieres control total: */
+.galeria-carrusel h3,
+.galeria-carrusel p,
+.galeria-carrusel strong {
+    display: none;
+}
+
+/* O, si usas la misma clase .carrusel, asegúrate de que el CSS que quita el texto en Promociones NO exista. */
+/* Si necesitas el texto en Promociones, NO añadas 'display: none;' a h3 y p dentro de .carrusel. */
+
+/* **IMPORTANTE:** En la GALERÍA, para que las imágenes se vean grandes y cuadradas: */
+.carrusel-track article {
+    padding-bottom: 0; /* Elimina espacio si no hay texto */
+}
+
+.carrusel-track article img {
+    height: 350px; /* Tamaño fijo para que todas las imágenes se vean iguales */
+}
+
+/* ------------------------------------------------ */
+/* ESTILOS DE LA VISTA DE GALERÍA (GALLERY VIEW) */
+/* ------------------------------------------------ */
+
+.gallery-view {
+    padding: 40px;
+    background-color: #EFE6D9; /* Fondo claro */
+}
+
+/* El h2 de la galería debe usar el estilo de los h2 del menú (ya definido) */
+.gallery-view h2 {
+    
+}
+
+/* Contenedor principal de la cuadrícula */
+.gallery-grid {
+    display: grid;
+    /* 4 columnas de tamaño igual */
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; /* Espacio entre las imágenes */
+    padding: 20px 0;
+}
+
+/* Estilo de cada ítem (contenedor de la imagen) */
+.gallery-item {
+    overflow: hidden; /* Oculta partes de la imagen si se recorta */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Estilo de la imagen */
+.gallery-item img {
+    width: 100%;
+    /* Altura fija para hacerlas cuadradas y uniformes */
+    height: 300px; 
+    object-fit: cover; /* Asegura que la imagen cubra el área sin distorsión */
+    transition: transform 0.3s ease; /* Efecto de hover sutil */
+}
+
+/* Efecto de HOVER (opcional pero recomendado para galerías) */
+.gallery-item img:hover {
+    transform: scale(1.05); /* Zoom ligero al pasar el mouse */
+}
+
+
+
+/* ------------------------------------------------ */
+/* MEDIA QUERY para pantallas pequeñas (IMPORTANTE) */
+/* ------------------------------------------------ */
+
+@media (max-width: 1000px) {
+    /* En pantallas medianas, cambia a 2 columnas */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    /* En móviles, cambia a 1 columna */
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ESTILOS DE LOS TÍTULOS H2 DEL MENÚ (ROLLOS, RAMEN, BEBIDAS, GALERÍA, etc.) */
+.Rollos h2, .Ramen h2, .Bebidas h2, .gallery-view h2 {
+    font-size: 32px;
+    font-weight: 700; 
+    
+    /* ⬅️ ASEGURAMOS QUE EL COLOR DEL TEXTO SEA EL AZUL/OSCURO */
+    color: #1F2E45; 
+    
+    border-left: none;
+    padding-left: 0;
+    text-align: center; 
+    margin-left: 0; 
+    
+    /* La línea roja de abajo */
+    border-bottom: 2px solid #CC2E2E; 
+    width: 300px; 
+    margin: 0 auto 30px auto; 
+    padding-bottom: 5px; 
+}
